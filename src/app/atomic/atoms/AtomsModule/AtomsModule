@@ -1,0 +1,38 @@
+import { NgModule } from '@angular/core';
+import { CommonModule } from '@angular/common';
+
+// Importar todos los átomos
+import { ButtonComponent } from '../button/button';
+import { InputComponent } from '../input/input';
+import { BadgeComponent } from '../badge/badge';
+import { IconComponent } from '../icon/icon';
+import { AvatarComponent } from '../avatar/avatar';
+import { SpinnerComponent } from '../spiner/spiner';
+import { CheckboxComponent } from '../checkbox/checkbox';
+import { ToggleComponent } from '../toggle/toggle';
+import { TextareaComponent } from '../textarea/textarea';
+import { DividerComponent } from '../divider/divider';
+import { TooltipDirective } from '../tooltip/tooltip';
+
+const ATOMS = [
+  ButtonComponent,
+  InputComponent,
+  BadgeComponent,
+  IconComponent,
+  AvatarComponent,
+  SpinnerComponent,
+  CheckboxComponent,
+  ToggleComponent,
+  TextareaComponent,
+  DividerComponent,
+  TooltipDirective
+];
+
+@NgModule({
+  imports: [
+    CommonModule,
+    ...ATOMS
+  ],
+  exports: ATOMS
+})
+export class AtomsModule { }
